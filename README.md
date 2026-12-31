@@ -1,4 +1,4 @@
-# Auto-QA: Zero-Token Playwright QA Engine & MCP Server for AI Agents
+# Auto-QA — Playwright E2E Test Automation & MCP Server for AI Agents
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22.12.0-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
